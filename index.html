@@ -445,8 +445,8 @@
     function checkLevel() {
       const goal = goalFor(state.level);
       if (state.score >= goal) {
-        state.gems += 2 + Math.floor(state.level / 100);
-        state.diamonds += 1;
+        state.gems += 5 + Math.floor(state.level / 100);
+        state.diamonds += 2;
         state.techPoints += 1;
         state.score = 0;
         state.level = Math.min(10000, state.level + 1);
